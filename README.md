@@ -90,13 +90,6 @@ Functions: assignRandomDriver(), displayFare()
 
 8)Prompts both user and driver to rate each other.
 
-## 💻 Input & Output
-<img width="710" height="262" alt="image" src="https://github.com/user-attachments/assets/c60f5c06-5f4e-4923-8171-81dfe152ec97" />
-
-
-## Output Example
-
-<img width="708" height="395" alt="image" src="https://github.com/user-attachments/assets/9463b72d-d3cf-495c-b198-d61ffb945861" />
 
 ## 🚀 Future Improvements
 
